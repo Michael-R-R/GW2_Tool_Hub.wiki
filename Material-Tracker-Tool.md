@@ -1,7 +1,7 @@
 # How-to-Use
 TODO
 # Troubleshooting Guide
-### Error 3000
+### Error 3000: Invalid Import
 This error is caused by importing an invalid excel sheet from GW2 Efficiency using the `Material Tracker Tool`. The common cause for this error is when the user selects `Use own materials: Yes` on GW2 Efficiency and then proceeds to export the `Used own materials` excel sheet, instead of the `Shopping List` excel sheet. Refer to the following screenshots:
 
 `Used own materials`(Incorrect):
@@ -11,3 +11,5 @@ This error is caused by importing an invalid excel sheet from GW2 Efficiency usi
 `Shopping List` (Correct):
 
 ![shoppinglist](https://user-images.githubusercontent.com/54217603/122136114-ae02cc80-cdf6-11eb-9628-3c3124367f59.png)
+
+### Error 3001: Invalid Tab Name
