@@ -3,6 +3,9 @@ TODO
 # Tips and Tricks
 - Double click on a tab bar in order to rename it
 # Troubleshooting Guide
+### Error: Host Requires Authentication
+This error happens when the user clicks `Update Materials` in the `Material Tracker Tool`. The common cause of this error is that the user has not added their API key (API>Add API Key) and the API reply cannot retrieve the players account information. Another common issue is the user installs the application in a restrictive read/write folder, such as the `Program Files/Program Files (x86)`. If that is the case uninstall and reinstall to a different location to fix the issue. 
+
 ### Error 3000: Invalid Import
 This error is caused by importing an invalid excel sheet from GW2 Efficiency using the `Material Tracker Tool`. The common cause for this error is when the user selects `Use own materials: Yes` on GW2 Efficiency and then proceeds to export the `Used own materials` excel sheet, instead of the `Shopping List` excel sheet. Refer to the following screenshots:
 
