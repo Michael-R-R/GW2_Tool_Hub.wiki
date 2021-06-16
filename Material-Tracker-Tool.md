@@ -15,3 +15,7 @@ This error is caused by importing an invalid excel sheet from GW2 Efficiency usi
 ![shoppinglist](https://user-images.githubusercontent.com/54217603/122136114-ae02cc80-cdf6-11eb-9628-3c3124367f59.png)
 
 ### Error 3001: Invalid Tab Name
+This error is caused when the user attempts to enter an illegal tab name (either adding new tab or renaming). The common causes for this is the following:
+- `Tab name already exist`: User is attempting to enter a name that they have already created
+- `Tab name cannot begin with a number`: User is attempting to enter a name that starts with a number, I.E. '123Tab', '9Sunrise'
+- `Tab name cannot contain '-' or '.'`: User is attempting to enter a name that contains either a '-' or '.', I.E. 'Dawn-Sunrise', 'Dawn.Sunrise'
