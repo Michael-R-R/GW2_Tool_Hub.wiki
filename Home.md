@@ -1,5 +1,5 @@
 # Welcome
-Welcome to the GW2_Tool_Hub wiki!
+Welcome to the GW2 Tool Hub wiki!
 
 # Pages
 - <a href="https://github.com/Michael-R-R/GW2_Tool_Hub/wiki/Browser-Tool"> Browser Tool </a>
